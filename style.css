@@ -89,9 +89,10 @@ h1 {
 
 .todo-item {
   display: flex;
+  flex-direction : row;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 15px;
   background: #f9fafb;
   border: 1px solid var(--border);
   border-radius: 10px;
@@ -101,8 +102,9 @@ h1 {
 
 .todo-label {
   display: flex;
+  flex-direction : row;
   align-items: center;
-  gap: 10px;
+  gap: 15px;
   flex: 1;
   word-break: break-word;
 }
