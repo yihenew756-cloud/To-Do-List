@@ -26,6 +26,8 @@ body {
 }
 
 .container {
+  display : flex;
+  flex-direction : row;
   width: min(90%, 500px);
   background: var(--card);
   padding: 30px 24px;
